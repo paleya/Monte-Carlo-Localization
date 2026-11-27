@@ -1,0 +1,773 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > Main</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">&lt;empty package name&gt;</a>
+</div>
+
+<h1>Coverage Summary for Class: Main (&lt;empty package name&gt;)</h1>
+
+<table class="coverageStats">
+
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Branch, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">Main</td>
+<td class="coverageStat">
+  <span class="percent">
+    95.5%
+  </span>
+  <span class="absValue">
+    (21/22)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    93.5%
+  </span>
+  <span class="absValue">
+    (86/92)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    99.1%
+  </span>
+  <span class="absValue">
+    (232/234)
+  </span>
+</td>
+</tr>
+  <tr>
+    <td class="name">Main$1</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (2/2)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (6/6)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (22/22)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">Main$Circle</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">Main$OdomLine</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">Main$Pose</td>
+<td class="coverageStat">
+  <span class="percent">
+    50%
+  </span>
+  <span class="absValue">
+    (1/2)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    40%
+  </span>
+  <span class="absValue">
+    (2/5)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">Main$Segment</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">Main$Sensor</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+  </tr>
+  <tr>
+    <td class="name">Main$SensorLine</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (2/2)
+  </span>
+</td>
+  </tr>
+<tr>
+  <td class="name"><strong>Total</strong></td>
+<td class="coverageStat">
+  <span class="percent">
+    93.5%
+  </span>
+  <span class="absValue">
+    (29/31)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    93.9%
+  </span>
+  <span class="absValue">
+    (92/98)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    98.1%
+  </span>
+  <span class="absValue">
+    (262/267)
+  </span>
+</td>
+</tr>
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;import javax.swing.*;
+&nbsp;import javax.swing.Timer;
+&nbsp;import java.awt.*;
+&nbsp;import java.io.*;
+&nbsp;import java.nio.file.Files;
+&nbsp;import java.util.*;
+&nbsp;import java.util.List;
+&nbsp;
+<b class="nc">&nbsp;public class Main {</b>
+&nbsp;
+&nbsp;    /* ===================== CONFIG ===================== */
+&nbsp;
+&nbsp;    static final String INPUT_PATH = &quot;\\C:\\Users\\li_al\\Downloads\\input.csv&quot;;
+&nbsp;
+&nbsp;    static final double FIELD_W = 144.0;
+&nbsp;    static final double FIELD_H = 144.0;
+&nbsp;
+&nbsp;    static final int NUM_PARTICLES = 500;
+&nbsp;    static final double SENSOR_SIGMA = 1.5;
+&nbsp;    static final double MAX_DIST = 40.0;
+&nbsp;
+&nbsp;    static final double MOVE_NOISE = 0.05;
+&nbsp;    static final double ANG_NOISE = 0.02; // radians
+&nbsp;    static final double RESAMPLE_NOISE = 1;
+&nbsp;
+&nbsp;    static final int CANVAS_W = 700;
+&nbsp;    static final double SCALE = CANVAS_W / FIELD_W;
+&nbsp;
+&nbsp;    static Timer timer;
+<b class="fc">&nbsp;    static int subStep = 0;   // 0..10 inside one sensor frame</b>
+&nbsp;
+&nbsp;    /* ===================== DATA TYPES ===================== */
+&nbsp;
+&nbsp;    static class Pose {
+&nbsp;        double x, y, heading, weight;
+<b class="fc">&nbsp;        Pose(double x, double y, double h) {</b>
+<b class="fc">&nbsp;            this.x = x; this.y = y; this.heading = h; this.weight = 1.0;</b>
+&nbsp;        }
+&nbsp;        Pose copy() {
+<b class="nc">&nbsp;            Pose p = new Pose(x,y,heading);</b>
+<b class="nc">&nbsp;            p.weight = weight;</b>
+<b class="nc">&nbsp;            return p;</b>
+&nbsp;        }
+&nbsp;    }
+&nbsp;
+&nbsp;    static class Circle {
+&nbsp;        double x,y,r;
+<b class="fc">&nbsp;        Circle(double x,double y,double r){this.x=x;this.y=y;this.r=r;}</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static class Segment {
+&nbsp;        double x1,y1,x2,y2;
+<b class="fc">&nbsp;        Segment(double a,double b,double c,double d){x1=a;y1=b;x2=c;y2=d;}</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static class Sensor {
+&nbsp;        double dx, dy, angle;
+<b class="fc">&nbsp;        Sensor(double dx,double dy,double a){this.dx=dx;this.dy=dy;this.angle=a;}</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static class OdomLine {
+&nbsp;        double axial, headingDeg;
+<b class="fc">&nbsp;        OdomLine(double a,double h){axial=a;headingDeg=h;}</b>
+&nbsp;    }
+&nbsp;
+<b class="fc">&nbsp;    static class SensorLine {</b>
+<b class="fc">&nbsp;        double[] d = new double[3];</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== STATE ===================== */
+&nbsp;
+<b class="fc">&nbsp;    static List&lt;OdomLine&gt; odom = new ArrayList&lt;&gt;();</b>
+<b class="fc">&nbsp;    static List&lt;SensorLine&gt; sensorsIn = new ArrayList&lt;&gt;();</b>
+<b class="fc">&nbsp;    static List&lt;Long&gt; timestamps = new ArrayList&lt;&gt;();</b>
+&nbsp;
+<b class="fc">&nbsp;    static List&lt;Pose&gt; particles = new ArrayList&lt;&gt;();</b>
+&nbsp;    static Pose deadReckoning;
+&nbsp;
+<b class="fc">&nbsp;    static List&lt;Circle&gt; circles = new ArrayList&lt;&gt;();</b>
+<b class="fc">&nbsp;    static List&lt;Segment&gt; segments = new ArrayList&lt;&gt;();</b>
+<b class="fc">&nbsp;    static List&lt;Sensor&gt; sensors = new ArrayList&lt;&gt;();</b>
+&nbsp;
+<b class="fc">&nbsp;    static Random rng = new Random(0);</b>
+&nbsp;
+<b class="fc">&nbsp;    static int step = 0;</b>
+&nbsp;
+&nbsp;    /* ===================== MAIN ===================== */
+&nbsp;
+&nbsp;    public static void main(String[] args) throws Exception {
+<b class="fc">&nbsp;        loadInput(INPUT_PATH);</b>
+<b class="fc">&nbsp;        initMap();</b>
+<b class="fc">&nbsp;        initSensors();</b>
+<b class="fc">&nbsp;        initParticles(59, 24.5, Math.toRadians(90));</b>
+&nbsp;
+<b class="fc">&nbsp;        SwingUtilities.invokeLater(Main::startUI);</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== INPUT ===================== */
+&nbsp;
+&nbsp;    static void loadInput(String path) throws Exception {
+<b class="fc">&nbsp;        List&lt;String&gt; lines = Files.readAllLines(new File(path).toPath());</b>
+<b class="fc">&nbsp;        for (String line : lines) {</b>
+<b class="fc">&nbsp;            String[] p = line.trim().split(&quot;,&quot;);</b>
+<b class="fc">&nbsp;            timestamps.add(Long.parseLong(p[0].trim())); // first column = timestamp</b>
+&nbsp;            // each row: timestamp, axial1, heading1, axial2, heading2, ..., axial10, heading10, left, back, right
+&nbsp;
+&nbsp;            // 10 odometry updates
+<b class="fc">&nbsp;            for (int j = 0; j &lt; 10; j++) {</b>
+<b class="fc">&nbsp;                double axial = Double.parseDouble(p[1 + j*2].trim());</b>
+<b class="fc">&nbsp;                double heading = Double.parseDouble(p[1 + j*2 + 1].trim());</b>
+<b class="fc">&nbsp;                odom.add(new OdomLine(axial, heading));</b>
+&nbsp;            }
+&nbsp;
+&nbsp;            // sensor update (last 3 columns)
+<b class="fc">&nbsp;            SensorLine sl = new SensorLine();</b>
+<b class="fc">&nbsp;            sl.d[0] = Double.parseDouble(p[p.length - 3].trim());</b>
+<b class="fc">&nbsp;            sl.d[1] = Double.parseDouble(p[p.length - 2].trim());</b>
+<b class="fc">&nbsp;            sl.d[2] = Double.parseDouble(p[p.length - 1].trim());</b>
+<b class="fc">&nbsp;            sensorsIn.add(sl);</b>
+&nbsp;        }
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== INITIALIZATION ===================== */
+&nbsp;
+&nbsp;    static void initParticles(double x,double y,double h){
+<b class="fc">&nbsp;        particles.clear();</b>
+<b class="fc">&nbsp;        for(int i=0;i&lt;NUM_PARTICLES;i++){</b>
+<b class="fc">&nbsp;            particles.add(new Pose(</b>
+<b class="fc">&nbsp;                    x + rng.nextGaussian()*0.2,</b>
+<b class="fc">&nbsp;                    y + rng.nextGaussian()*0.2,</b>
+&nbsp;                    h
+&nbsp;            ));
+&nbsp;        }
+<b class="fc">&nbsp;        deadReckoning = new Pose(x,y,h);</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static void initSensors(){
+<b class="fc">&nbsp;        sensors.add(new Sensor(2, 6.375, Math.toRadians(90)));   // left</b>
+<b class="fc">&nbsp;        sensors.add(new Sensor(-3.375, -5.93, Math.toRadians(180)));                    // back</b>
+<b class="fc">&nbsp;        sensors.add(new Sensor(2,-6.375, Math.toRadians(-90)));  // right</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static void initMap(){
+<b class="fc">&nbsp;        segments.add(new Segment(0.5,0.5,143.5,0.5));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(143.5,0.5,143.5,143.5));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(143.5,143.5,0.5,143.5));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(0.5,143.5,0.5,0.5));</b>
+&nbsp;
+<b class="fc">&nbsp;        segments.add(new Segment(26.828,48,24,50.828));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(24,50.828,21.172,48));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(26.828,96,24,93.172));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(24,93.172,21.172,96));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(117.172,48,120,50.828));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(120,50.828,122.828,48));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(117.172,96,120,93.172));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(120,93.172,122.828,96));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(71.646,69.172,69.172,71.646));</b>
+<b class="fc">&nbsp;        segments.add(new Segment(74.828,72.354,72.354,74.828));</b>
+&nbsp;
+&nbsp;
+&nbsp;
+<b class="fc">&nbsp;        circles.add(new Circle(24,3,2.5));</b>
+<b class="fc">&nbsp;        circles.add(new Circle(24,141,2.5));</b>
+<b class="fc">&nbsp;        circles.add(new Circle(120,3,2.5));</b>
+<b class="fc">&nbsp;        circles.add(new Circle(120,141,2.5));</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static void printSpread() {
+<b class="fc">&nbsp;        double meanX = 0, meanY = 0;</b>
+<b class="fc">&nbsp;        int n = particles.size();</b>
+&nbsp;
+<b class="fc">&nbsp;        for (Pose p : particles) {</b>
+<b class="fc">&nbsp;            meanX += p.x;</b>
+<b class="fc">&nbsp;            meanY += p.y;</b>
+&nbsp;        }
+<b class="fc">&nbsp;        meanX /= n;</b>
+<b class="fc">&nbsp;        meanY /= n;</b>
+&nbsp;
+<b class="fc">&nbsp;        double varX = 0, varY = 0;</b>
+<b class="fc">&nbsp;        for (Pose p : particles) {</b>
+<b class="fc">&nbsp;            double dx = p.x - meanX;</b>
+<b class="fc">&nbsp;            double dy = p.y - meanY;</b>
+<b class="fc">&nbsp;            varX += dx * dx * p.weight;</b>
+<b class="fc">&nbsp;            varY += dy * dy * p.weight;</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        System.out.printf(</b>
+&nbsp;                &quot;%.3f, %.3f\n&quot;,
+<b class="fc">&nbsp;                varX, varY</b>
+&nbsp;        );
+&nbsp;    }
+&nbsp;
+&nbsp;    static Pose estimatePose() {
+<b class="fc">&nbsp;        double sx = 0, sy = 0, sw = 0;</b>
+<b class="fc">&nbsp;        for (Pose p : particles) {</b>
+<b class="fc">&nbsp;            sx += p.x * p.weight;</b>
+<b class="fc">&nbsp;            sy += p.y * p.weight;</b>
+<b class="fc">&nbsp;            sw += p.weight;</b>
+&nbsp;        }
+<b class="pc">&nbsp;        if (sw &lt;= 0) return deadReckoning;</b>
+<b class="fc">&nbsp;        return new Pose(sx / sw, sy / sw, particles.get(0).heading);</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static double getVarX(Pose est) {
+<b class="fc">&nbsp;        double v = 0;</b>
+<b class="fc">&nbsp;        for (Pose p : particles) {</b>
+<b class="fc">&nbsp;            double dx = p.x - est.x;</b>
+<b class="fc">&nbsp;            v += p.weight * dx * dx;</b>
+&nbsp;        }
+<b class="fc">&nbsp;        return v;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static double getVarY(Pose est) {
+<b class="fc">&nbsp;        double v = 0;</b>
+<b class="fc">&nbsp;        for (Pose p : particles) {</b>
+<b class="fc">&nbsp;            double dy = p.y - est.y;</b>
+<b class="fc">&nbsp;            v += p.weight * dy * dy;</b>
+&nbsp;        }
+<b class="fc">&nbsp;        return v;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== MCL LOOP ===================== */
+&nbsp;    static void stepOnce(JPanel p) {
+<b class="fc">&nbsp;        if (subStep &lt; 10) {</b>
+<b class="fc">&nbsp;            OdomLine o = odom.get(step * 10 + subStep);</b>
+<b class="fc">&nbsp;            applyMotion(o);</b>
+&nbsp;        } else {
+<b class="fc">&nbsp;            SensorLine sl = sensorsIn.get(step);</b>
+<b class="fc">&nbsp;            stepMCL(sl);</b>
+<b class="fc">&nbsp;            step++;</b>
+&nbsp;        }
+<b class="fc">&nbsp;        subStep = (subStep + 1) % 11;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== MOTION MODEL ===================== */
+&nbsp;
+<b class="fc">&nbsp;    static double lastAxial = Double.NaN;</b>
+<b class="fc">&nbsp;    static double lastHeading = Double.NaN;</b>
+&nbsp;
+&nbsp;    static void applyMotion(OdomLine o){
+<b class="fc">&nbsp;        if(Double.isNaN(lastAxial)){</b>
+<b class="fc">&nbsp;            lastAxial = o.axial;</b>
+<b class="fc">&nbsp;            lastHeading = o.headingDeg;</b>
+&nbsp;            return;
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        double dA = o.axial - lastAxial;</b>
+<b class="fc">&nbsp;        double dH = Math.toRadians(o.headingDeg - lastHeading);</b>
+<b class="fc">&nbsp;        double mid = Math.toRadians((o.headingDeg + lastHeading) * 0.5);</b>
+&nbsp;
+<b class="fc">&nbsp;        double localX = 0;</b>
+<b class="fc">&nbsp;        double localY = (Math.abs(dH)&lt;1e-6) ? dA :</b>
+<b class="fc">&nbsp;                2*Math.sin(dH/2)*(dA/dH);</b>
+&nbsp;
+<b class="fc">&nbsp;        double dx = localY*Math.cos(mid) - localX*Math.sin(mid);</b>
+<b class="fc">&nbsp;        double dy = localY*Math.sin(mid) + localX*Math.cos(mid);</b>
+&nbsp;
+<b class="fc">&nbsp;        for(Pose p: particles){</b>
+<b class="fc">&nbsp;            double scale = 1 + rng.nextGaussian()*MOVE_NOISE;</b>
+<b class="fc">&nbsp;            double eps = rng.nextGaussian()*ANG_NOISE;</b>
+<b class="fc">&nbsp;            double sinE = eps;</b>
+<b class="fc">&nbsp;            double cosE = 1 - eps*eps/2;</b>
+&nbsp;
+<b class="fc">&nbsp;            p.x += scale*(dx*cosE - dy*sinE);</b>
+<b class="fc">&nbsp;            p.y += scale*(dx*sinE + dy*cosE);</b>
+<b class="fc">&nbsp;            p.heading = Math.toRadians(o.headingDeg);</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        deadReckoning.x += dx;</b>
+<b class="fc">&nbsp;        deadReckoning.y += dy;</b>
+<b class="fc">&nbsp;        deadReckoning.heading = Math.toRadians(o.headingDeg);</b>
+&nbsp;
+<b class="fc">&nbsp;        lastAxial = o.axial;</b>
+<b class="fc">&nbsp;        lastHeading = o.headingDeg;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== SENSOR MODEL ===================== */
+&nbsp;
+&nbsp;    static void stepMCL(SensorLine sl){
+<b class="fc">&nbsp;        int N = particles.size();</b>
+<b class="fc">&nbsp;        for(Pose p : particles) {</b>
+<b class="fc">&nbsp;            p.weight = 1.0;</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        double mult = 1.0/(2*SENSOR_SIGMA*SENSOR_SIGMA);</b>
+<b class="fc">&nbsp;        double heading = particles.getFirst().heading;</b>
+&nbsp;
+<b class="fc">&nbsp;        for(int s=0;s&lt;3;s++){</b>
+<b class="pc">&nbsp;            if(sl.d[s]&lt;0) continue;</b>
+<b class="fc">&nbsp;            Sensor se = sensors.get(s);</b>
+<b class="fc">&nbsp;            double measured = Math.min(sl.d[s], MAX_DIST);</b>
+&nbsp;
+<b class="fc">&nbsp;            double dx = Math.cos(heading + se.angle);</b>
+<b class="fc">&nbsp;            double dy = Math.sin(heading + se.angle);</b>
+&nbsp;
+<b class="fc">&nbsp;            double sdx = se.dx*Math.cos(heading) - se.dy*Math.sin(heading);</b>
+<b class="fc">&nbsp;            double sdy = se.dx*Math.sin(heading) + se.dy*Math.cos(heading);</b>
+&nbsp;
+<b class="fc">&nbsp;            for(int i=0;i&lt;N;i++){</b>
+<b class="fc">&nbsp;                Pose p = particles.get(i);</b>
+<b class="fc">&nbsp;                double exp = expected(p, sdx, sdy, dx, dy);</b>
+<b class="fc">&nbsp;                double pm = measured;</b>
+&nbsp;
+<b class="fc">&nbsp;                double err = Math.min(exp,MAX_DIST) - pm;</b>
+<b class="fc">&nbsp;                p.weight *= Math.exp(-err*err*mult);</b>
+&nbsp;            }
+&nbsp;        }
+<b class="fc">&nbsp;        for(Pose p : particles) {</b>
+<b class="fc">&nbsp;            p.weight = Math.pow(p.weight, 1.0 / 3.0);</b>
+&nbsp;        }
+<b class="fc">&nbsp;        double sum=0;</b>
+<b class="fc">&nbsp;        for(int i=0;i&lt;N;i++){</b>
+<b class="fc">&nbsp;            sum+=particles.get(i).weight;</b>
+&nbsp;        }
+<b class="pc">&nbsp;        if (sum &lt;= 0) {</b>
+<b class="nc">&nbsp;            for (Pose p : particles) p.weight = 1.0 / particles.size();</b>
+&nbsp;        } else {
+<b class="fc">&nbsp;            for (Pose p : particles) p.weight /= sum;</b>
+&nbsp;        }
+&nbsp;
+<b class="fc">&nbsp;        Pose est = estimatePose();</b>
+<b class="fc">&nbsp;        double varX = getVarX(est);</b>
+<b class="fc">&nbsp;        double varY = getVarY(est);</b>
+&nbsp;
+<b class="fc">&nbsp;        double good = 1.75, bad = 3.25; // 1.75, 3.25</b>
+&nbsp;
+<b class="fc">&nbsp;        double trustX = varX &lt;= good ? 1.0 : varX &gt;= bad ? 0.0 : (bad - varX) / (bad - good);</b>
+<b class="fc">&nbsp;        double trustY = varY &lt;= good ? 1.0 : varY &gt;= bad ? 0.0 : (bad - varY) / (bad - good);</b>
+&nbsp;
+<b class="fc">&nbsp;        double baseAlpha = 0.3;</b>
+<b class="fc">&nbsp;        deadReckoning.x += baseAlpha * trustX * (est.x - deadReckoning.x);</b>
+<b class="fc">&nbsp;        deadReckoning.y += baseAlpha * trustY * (est.y - deadReckoning.y);</b>
+&nbsp;
+&nbsp;
+&nbsp;
+<b class="fc">&nbsp;        printSpread();</b>
+<b class="fc">&nbsp;        resample();</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== RAYCAST ===================== */
+&nbsp;
+&nbsp;    static double expected(Pose p,double sdx,double sdy,double dx,double dy){
+<b class="fc">&nbsp;        double ox=p.x+sdx, oy=p.y+sdy;</b>
+<b class="fc">&nbsp;        double best=MAX_DIST;</b>
+<b class="fc">&nbsp;        for(Circle c:circles){</b>
+<b class="fc">&nbsp;            Double t=rayCircle(ox,oy,dx,dy,c);</b>
+<b class="fc">&nbsp;            if(t!=null) best=Math.min(best,t);</b>
+&nbsp;        }
+<b class="fc">&nbsp;        for(Segment s:segments){</b>
+<b class="fc">&nbsp;            Double t=raySegment(ox,oy,dx,dy,s);</b>
+<b class="fc">&nbsp;            if(t!=null) best=Math.min(best,t);</b>
+&nbsp;        }
+<b class="fc">&nbsp;        return best;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static Double rayCircle(double ox,double oy,double dx,double dy,Circle c){
+<b class="fc">&nbsp;        double fx=ox-c.x, fy=oy-c.y;</b>
+<b class="fc">&nbsp;        double a=dx*dx+dy*dy;</b>
+<b class="fc">&nbsp;        double b=2*(fx*dx+fy*dy);</b>
+<b class="fc">&nbsp;        double cc=fx*fx+fy*fy-c.r*c.r;</b>
+<b class="fc">&nbsp;        double d=b*b-4*a*cc;</b>
+<b class="fc">&nbsp;        if(d&lt;0) return null;</b>
+<b class="fc">&nbsp;        double s=Math.sqrt(d);</b>
+<b class="fc">&nbsp;        double t1=(-b-s)/(2*a), t2=(-b+s)/(2*a);</b>
+<b class="fc">&nbsp;        double t=1e9;</b>
+<b class="fc">&nbsp;        if(t1&gt;=0) t=t1;</b>
+<b class="fc">&nbsp;        if(t2&gt;=0) t=Math.min(t,t2);</b>
+<b class="fc">&nbsp;        return t&lt;1e9?t:null;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static Double raySegment(double ox,double oy,double dx,double dy,Segment s){
+<b class="fc">&nbsp;        double rx=s.x2-s.x1, ry=s.y2-s.y1;</b>
+<b class="fc">&nbsp;        double det=-dx*ry+dy*rx;</b>
+<b class="fc">&nbsp;        if(Math.abs(det)&lt;1e-9) return null;</b>
+<b class="fc">&nbsp;        double cx=s.x1-ox, cy=s.y1-oy;</b>
+<b class="fc">&nbsp;        double t=(cx*(-ry)-cy*(-rx))/det;</b>
+<b class="fc">&nbsp;        double u=(dx*cy-dy*cx)/det;</b>
+<b class="fc">&nbsp;        return (t&gt;=0&amp;&amp;u&gt;=0&amp;&amp;u&lt;=1)?t:null;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    /* ===================== RESAMPLING ===================== */
+&nbsp;
+&nbsp;    static void resample(){
+<b class="fc">&nbsp;        Pose est = estimatePose();</b>
+<b class="fc">&nbsp;        double spread = 0.0;</b>
+<b class="fc">&nbsp;        for (Pose p : particles) {</b>
+<b class="fc">&nbsp;            double dx = p.x - est.x;</b>
+<b class="fc">&nbsp;            double dy = p.y - est.y;</b>
+<b class="fc">&nbsp;            spread += dx*dx + dy*dy;</b>
+&nbsp;        }
+<b class="fc">&nbsp;        spread = Math.sqrt(spread / particles.size());</b>
+<b class="fc">&nbsp;        double mult = Math.min(1.0, Math.max(spread, 0.25));</b>
+&nbsp;
+<b class="fc">&nbsp;        List&lt;Pose&gt; next=new ArrayList&lt;&gt;();</b>
+<b class="fc">&nbsp;        double[] cdf=new double[particles.size()];</b>
+<b class="fc">&nbsp;        cdf[0]=particles.get(0).weight;</b>
+<b class="fc">&nbsp;        for(int i=1;i&lt;cdf.length;i++) cdf[i]=cdf[i-1]+particles.get(i).weight;</b>
+&nbsp;
+<b class="fc">&nbsp;        double step=1.0/particles.size();</b>
+<b class="fc">&nbsp;        double r=rng.nextDouble()*step;</b>
+<b class="fc">&nbsp;        int i=0;</b>
+&nbsp;
+<b class="fc">&nbsp;        for(int m=0;m&lt;particles.size();m++){</b>
+<b class="fc">&nbsp;            double u=r+m*step;</b>
+<b class="fc">&nbsp;            while(u&gt;cdf[i]) i++;</b>
+<b class="fc">&nbsp;            Pose b=particles.get(i);</b>
+<b class="fc">&nbsp;            next.add(new Pose(</b>
+<b class="fc">&nbsp;                    b.x+rng.nextGaussian()*RESAMPLE_NOISE * mult,</b>
+<b class="fc">&nbsp;                    b.y+rng.nextGaussian()*RESAMPLE_NOISE * mult,</b>
+&nbsp;                    b.heading
+&nbsp;            ));
+&nbsp;        }
+<b class="fc">&nbsp;        particles=next;</b>
+&nbsp;    }
+&nbsp;
+&nbsp;
+&nbsp;    /* ===================== UI ===================== */
+&nbsp;
+&nbsp;    static int computeDelayMs() {
+<b class="pc">&nbsp;        if (step + 1 &gt;= timestamps.size()) return 10;</b>
+&nbsp;
+<b class="fc">&nbsp;        long dt = timestamps.get(step + 1) - timestamps.get(step);</b>
+<b class="fc">&nbsp;        dt = Math.max(dt, 1); // safety</b>
+<b class="fc">&nbsp;        return (int)Math.max(1, dt / 11);</b>
+&nbsp;    }
+&nbsp;
+&nbsp;    static void startUI(){
+<b class="fc">&nbsp;        JFrame f=new JFrame(&quot;MCL Visualizer&quot;);</b>
+<b class="fc">&nbsp;        JPanel p=new JPanel(){</b>
+&nbsp;            protected void paintComponent(Graphics g0){
+<b class="fc">&nbsp;                super.paintComponent(g0);</b>
+<b class="fc">&nbsp;                Graphics2D g=(Graphics2D)g0;</b>
+&nbsp;
+&nbsp;                // Background
+<b class="fc">&nbsp;                g.setColor(Color.WHITE);</b>
+<b class="fc">&nbsp;                g.fillRect(0,0,CANVAS_W,(int)(FIELD_H*SCALE));</b>
+&nbsp;
+&nbsp;                // Draw walls
+<b class="fc">&nbsp;                g.setColor(Color.BLACK);</b>
+<b class="fc">&nbsp;                for(Segment s:segments){</b>
+<b class="fc">&nbsp;                    int x1=(int)(s.x1*SCALE), y1=(int)((FIELD_H-s.y1)*SCALE);</b>
+<b class="fc">&nbsp;                    int x2=(int)(s.x2*SCALE), y2=(int)((FIELD_H-s.y2)*SCALE);</b>
+<b class="fc">&nbsp;                    g.drawLine(x1,y1,x2,y2);</b>
+&nbsp;                }
+&nbsp;
+&nbsp;                // Draw obstacles
+<b class="fc">&nbsp;                for(Circle c:circles){</b>
+<b class="fc">&nbsp;                    int x=(int)((c.x-c.r)*SCALE), y=(int)((FIELD_H-(c.y+c.r))*SCALE);</b>
+<b class="fc">&nbsp;                    int d=(int)(c.r*2*SCALE);</b>
+<b class="fc">&nbsp;                    g.drawOval(x,y,d,d);</b>
+&nbsp;                }
+&nbsp;
+&nbsp;                // Draw particles
+<b class="fc">&nbsp;                g.setColor(Color.BLUE);</b>
+<b class="fc">&nbsp;                for(Pose po:particles){</b>
+<b class="fc">&nbsp;                    int x=(int)(po.x*SCALE);</b>
+<b class="fc">&nbsp;                    int y=(int)((FIELD_H-po.y)*SCALE);</b>
+<b class="fc">&nbsp;                    g.fillOval(x-1,y-1,2,2);</b>
+&nbsp;                }
+&nbsp;
+&nbsp;                // Draw estimated pose
+<b class="fc">&nbsp;                Pose est=deadReckoning;</b>
+<b class="fc">&nbsp;                g.setColor(Color.MAGENTA);</b>
+<b class="fc">&nbsp;                g.fillOval((int)(est.x*SCALE)-4,(int)((FIELD_H-est.y)*SCALE)-4,8,8);</b>
+&nbsp;
+&nbsp;
+&nbsp;            }
+&nbsp;        };
+&nbsp;
+<b class="fc">&nbsp;        f.add(p);</b>
+<b class="fc">&nbsp;        f.setSize(CANVAS_W+16,(int)(FIELD_H*SCALE)+39);</b>
+<b class="fc">&nbsp;        f.setVisible(true);</b>
+&nbsp;
+<b class="fc">&nbsp;        timer = new Timer(1, null);</b>
+&nbsp;
+<b class="fc">&nbsp;        timer.addActionListener(e -&gt; {</b>
+<b class="fc">&nbsp;            if (step &gt;= sensorsIn.size()) {</b>
+<b class="fc">&nbsp;                timer.stop();</b>
+&nbsp;                return;
+&nbsp;            }
+&nbsp;
+<b class="fc">&nbsp;            stepOnce(p);</b>
+<b class="fc">&nbsp;            p.repaint();</b>
+&nbsp;
+&nbsp;            // when a sensor step just finished, update delay
+<b class="fc">&nbsp;            if (subStep == 0) {</b>
+<b class="fc">&nbsp;                timer.setDelay(computeDelayMs());</b>
+&nbsp;            }
+&nbsp;        });
+&nbsp;
+<b class="fc">&nbsp;        timer.setDelay(computeDelayMs());</b>
+<b class="fc">&nbsp;        timer.start();</b>
+&nbsp;
+<b class="fc">&nbsp;        new Timer(10, e-&gt;{</b>
+<b class="fc">&nbsp;            if(step&lt;sensorsIn.size()){</b>
+<b class="fc">&nbsp;                stepOnce(p);</b>
+<b class="fc">&nbsp;                p.repaint();</b>
+&nbsp;            }
+<b class="fc">&nbsp;        }).start();</b>
+&nbsp;    }
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2026-02-02 10:19</div>
+</div>
+</body>
+</html>
